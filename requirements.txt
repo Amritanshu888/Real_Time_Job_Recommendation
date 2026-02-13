@@ -1,0 +1,5 @@
+streamlit ## For user interface
+openai
+pymupdf ## As resume in pdf
+python-dotenv
+apify-client ## Python SDK for Apify(Access information with the help of API)
